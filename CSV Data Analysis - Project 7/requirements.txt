@@ -1,0 +1,10 @@
+﻿langchain
+streamlit
+openai
+tiktoken
+python-dotenv
+langchain-openai
+langchain-groq
+langchain_experimental
+tabulate
+langchain-core
